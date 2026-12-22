@@ -74,5 +74,7 @@ const base = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL :
         .demo-bar { position: static; justify-content: center; padding: 8px 16px 28px; background: var(--demo-bar-bg, transparent); }
       }
     </style>
+    {/* Visitas: Cloudflare Web Analytics, sin cookies. Solo en la web publicada. */}
+    {import.meta.env.PROD && <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "3dc987defcad4cfb94f2b71200af9ab2"}'></script>}
   </body>
 </html>
